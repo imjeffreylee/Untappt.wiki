@@ -1,0 +1,36 @@
+Hosting on Heroku (10/01/19)
+
+New account creation, login, and guest/demo login (10/02/19, 1 day)
+Users can sign up, sign in, log out
+Users can use a demo login to try the site
+Users can’t use certain features without logging in (add friends, check in, create drinks)
+
+Drink CRUD (10/03/19, 1 day)
+Logged in users can create a drink with a drink name, a brewery name, ABV, IBU, style, and description.
+Logged in users can see beer show pages with a beer name, a brewery name, style, ABV, IBU, and ratings.
+Logged in users can edit a drink
+Logged in users can delete drink
+
+Checkins (10/04/19, 1 day)
+Logged in users can check in with a drink on the drink show page
+Logged in users can add a location
+
+Checkins Feed (10/05/19, 1 day)
+Logged in users can see all checkin feeds
+
+Profile (10/06/19, 1 day)
+Logged in users can see their own profiles
+Profile page shows user’s checkins, wish list, badges, and top beers.
+
+Bonus: Friendships (10/07/19, 2 days)
+Logged in users can add friends
+Logged in users can look up friends’ profile page
+In a friend’s profile page, a friend user can see his/her checkins
+
+Bonus: Search (10/08/19, 1 day)
+Users can search for other users, drinks, and venues through text to see that user’s profile
+
+Bonus: Badges (10/09/19, 1 day)
+Users can win badges
+
+Production README (10/10/19)
