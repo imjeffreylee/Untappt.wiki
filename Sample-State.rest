@@ -1,5 +1,4 @@
 {
-
   entities: {
     drinks: {
       1: {
