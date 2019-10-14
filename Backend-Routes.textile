@@ -1,0 +1,33 @@
+HTML
+GET / StaticPagesController#root
+
+API Endpoints
+users
+GET /api/users – returns the user information of displayed chekins
+POST /api/users – sign up
+
+session
+POST /api/session – log in
+DELETE /api/session – log out
+
+drinks
+GET /api/drinks – returns relevant drinks (filtered by data/params)
+GET /api/drinks/:id – return a drink
+POST /api/drinks – create a drink
+PATCH /api/drinks/:id – edit a drink
+DELETE /api/drinks/:id – remove a drink
+
+breweries
+GET /api/breweries – returns breweries
+GET /api/breweries/:id – return a brewery
+POST /api/breweries – create a brewery
+PATCH /api/breweries/:id – edit a brewery
+DELETE /api/breweries/:id – delete a brewery
+
+checkins
+GET /api/checkins – returns relevant checkins (filtered by data/params)
+GET /api/checkins/:id – return checkins
+POST /api/checkins – create a checkin
+PATCH /api/checkins/:id – edit a checkin
+DELETE /api/checkins/:id – remove a checkin
+
